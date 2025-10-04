@@ -29,7 +29,7 @@ const connectDB = async () => {
 
 app.get("/test",async(req,res)=>{
   res.json({
-    msg:"UPDATING :test was successful"
+    msg:"FINAL UPDATE :test was successful"
   })
 })
 

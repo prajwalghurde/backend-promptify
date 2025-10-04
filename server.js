@@ -27,5 +27,10 @@ const connectDB = async () => {
   }
 };
 
-// ✅ Export app for testing
+app.get("/test",async(req,res)=>{
+  res.json({
+    msg:"test was successful"
+  })
+})
+
 export default app;
